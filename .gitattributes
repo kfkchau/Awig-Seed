@@ -1,0 +1,4 @@
+/src/** -text
+/build.sh text eol=lf
+/LICENSE -text
+/SHA256SUMS -text
